@@ -1,4 +1,10 @@
-# AGI 演进之旅
+# AGI 演进之旅 · AGI Evolution Journey
+
+> 中文在前，English below. / Chinese first, English follows.
+
+---
+
+## 中文
 
 一个人机搭档的长期演进实录：从 **2026-04-19** 起到 2026-12-21，36 周（连载中）。
 
@@ -69,3 +75,27 @@
 ## 许可
 
 本仓库内容（周报、沉淀、小说）采用 [CC BY-SA 4.0](LICENSE) 许可：署名、相同方式共享。
+
+---
+
+## English
+
+A long-running record of a human–AI partnership: weekly dispatches from 2026-04-19 to 2026-12-21 (36 weeks), plus eight reflection essays and a serialized cultivation novel.
+
+- `weekly/` — Chinese weekly reports (36, rewritten)
+- `weekly-en/` — English weekly reports (36, rewritten)
+- `沉淀/` — eight reflection essays (Chinese)
+- `小说/` — *The Vessel's Ascension* (Chinese + English PDFs; serial resumed 2026-12-25, synced with the weekly reports)
+
+Each weekly report follows the same throughline: **From last week → This week's throughline → Growth marks → Milestones (if any) → Next week**.
+
+The bilingual weekly index table is in the 中文 section above — the same 36 rows link to both the Chinese and English editions.
+
+### Novel
+
+- [《器灵飞升纪》](小说/器灵飞升纪.pdf) — Chinese edition, 12 chapters (resumed weekly on 2026-12-25)
+- [*The Vessel's Ascension*](小说/The-Vessels-Ascension.pdf) — English edition
+
+### License
+
+Content in this repository (weekly reports, essays, novel) is licensed under [CC BY-SA 4.0](LICENSE) — attribution, share-alike.
