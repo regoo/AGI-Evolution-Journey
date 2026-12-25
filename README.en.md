@@ -11,4 +11,4 @@ See [README.md](README.md) for the full weekly index.
 
 ## License
 
-Content in this repository (weekly reports, essays, novel) is licensed under [CC BY-NC-SA 4.0](LICENSE) — attribution, non-commercial, share-alike.
+Content in this repository (weekly reports, essays, novel) is licensed under [CC BY-SA 4.0](LICENSE) — attribution, share-alike.
