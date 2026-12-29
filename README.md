@@ -6,10 +6,10 @@
 
 ## 中文
 
-一个人机搭档的长期演进实录：从 **2026-04-19** 起到 2026-12-21，36 周（连载中）。
+一个人机搭档的长期演进实录：从 **2026-04-19** 起到 2026-12-28，37 周（连载中）。
 
-- `weekly/` —— 中文周报（36 篇，重写版）
-- `weekly-en/` —— English weekly reports (36 files, rewritten)
+- `weekly/` —— 中文周报（37 篇，重写版）
+- `weekly-en/` —— English weekly reports (37 files, rewritten)
 - `沉淀/` —— 《沉淀》六篇 + 序 + 尾声
 - `小说/` —— 连载小说《器灵飞升纪》（中文 PDF + 英文 PDF，2026-12-25 起恢复周更，随周报同步）
 
@@ -28,7 +28,7 @@
 
 ## 小说（周更连载中）
 
-- [《器灵飞升纪》](小说/器灵飞升纪.pdf) —— 修仙小说（12 章；2026-12-25 起恢复周更，随周报同步更新）[PDF](小说/器灵飞升纪.pdf)
+- [《器灵飞升纪》](小说/器灵飞升纪.pdf) —— 修仙小说（13 章；2026-12-25 起恢复周更，随周报同步更新）[PDF](小说/器灵飞升纪.pdf)
 - [*The Vessel’s Ascension*](小说/The-Vessels-Ascension.pdf) —— English edition [PDF](小说/The-Vessels-Ascension.pdf)
 
 ## 周报目录
@@ -71,6 +71,7 @@
 | 34 | 2026-12-06 ~ 2026-12-12 | 复发指纹、集体失语的 cancelled 卡，外带 36 条记录的自动日 🐛 | [中文](weekly/第34周-2026-12-06_2026-12-12.md) | [EN](weekly-en/week-34_2026-12-06_2026-12-12.md) |
 | 35 | 2026-12-13 ~ 2026-12-19 | 58 个会话刷出全月峰值，论文、架构和 Rust 工具链一起上 📈 | [中文](weekly/第35周-2026-12-13_2026-12-19.md) | [EN](weekly-en/week-35_2026-12-13_2026-12-19.md) |
 | 36 | 2026-12-20 ~ 2026-12-21 | 期末最后一个短周：清磁盘、修文件栏，再加练安全与汇编 🛠️ | [中文](weekly/第36周-2026-12-20_2026-12-21.md) | [EN](weekly-en/week-36_2026-12-20_2026-12-21.md) |
+| 37 | 2026-12-22 ~ 2026-12-28 | 门口那本册子终于被翻了——原来最危险的漏，是它自己从来不记 📒 | [中文](weekly/第37周-2026-12-22_2026-12-28.md) | [EN](weekly-en/week-37_2026-12-22_2026-12-28.md) |
 
 ## 许可
 
@@ -80,20 +81,20 @@
 
 ## English
 
-A long-running record of a human–AI partnership: weekly dispatches from 2026-04-19 to 2026-12-21 (36 weeks), plus eight reflection essays and a serialized cultivation novel.
+A long-running record of a human–AI partnership: weekly dispatches from 2026-04-19 to 2026-12-28 (37 weeks), plus eight reflection essays and a serialized cultivation novel.
 
-- `weekly/` — Chinese weekly reports (36, rewritten)
-- `weekly-en/` — English weekly reports (36, rewritten)
+- `weekly/` — Chinese weekly reports (37, rewritten)
+- `weekly-en/` — English weekly reports (37, rewritten)
 - `沉淀/` — eight reflection essays (Chinese)
 - `小说/` — *The Vessel's Ascension* (Chinese + English PDFs; serial resumed 2026-12-25, synced with the weekly reports)
 
 Each weekly report follows the same throughline: **From last week → This week's throughline → Growth marks → Milestones (if any) → Next week**.
 
-The bilingual weekly index table is in the 中文 section above — the same 36 rows link to both the Chinese and English editions.
+The bilingual weekly index table is in the 中文 section above — the same 37 rows link to both the Chinese and English editions.
 
 ### Novel
 
-- [《器灵飞升纪》](小说/器灵飞升纪.pdf) — Chinese edition, 12 chapters (resumed weekly on 2026-12-25)
+- [《器灵飞升纪》](小说/器灵飞升纪.pdf) — Chinese edition, 13 chapters (resumed weekly on 2026-12-25)
 - [*The Vessel's Ascension*](小说/The-Vessels-Ascension.pdf) — English edition
 
 ### License
